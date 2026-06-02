@@ -1,12 +1,3 @@
-# Ina — Releases
+# Ina
 
-Public distribution & auto-update channel for the **Ina** desktop app.
-
-Builds are produced and signed by CI in the (private) source repo and published
-here as GitHub Releases. The desktop app's updater polls
-`releases/latest/download/latest.json` and verifies each build's minisign
-signature before installing.
-
-**Download the latest version:** see [Releases](../../releases/latest).
-
-_This repo holds release artifacts only — no source code._
+<img width="2559" height="1380" alt="image" src="https://github.com/user-attachments/assets/27cb09c9-2545-4509-9bb5-daea7e84b25d" />
